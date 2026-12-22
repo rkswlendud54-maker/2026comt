@@ -1,0 +1,19 @@
+a = float(input("첫 번째 값:"))
+b = float(input("두 번째 값:"))
+c = float(input("세 번째 값:"))
+square = a**2
+rectangle = a*b
+triangle = a*b/2
+parallelogram = a*b
+trapezoid = (a+b)*c/2
+rectangular_box = 2*a*b+2*a*c+2*b*c
+cube = 6*a**2
+circular_ring = 3.14*(a**2-b**2)
+print("square의 넓이:",square)
+print("rectangle의 넓이:",rectangle)
+print("triangle의 넓이:", triangle)
+print("parallelogram의 넓이:", parallelogram)
+print("trapezoid의 넓이:", trapezoid)
+print("rectangular_box의 넓이:", rectangular_box)
+print("cube의 넓이:",cube)
+print("circular_ring의 넓이:", circular_ring)
