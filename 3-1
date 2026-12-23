@@ -1,0 +1,7 @@
+num = input("2진수 입력>>")
+a = int(num[0])
+b = int(num[1])
+c = int(num[2])
+
+x = a*2**2 + b*2**1 + c*2**0
+print("10진수로 변환된 값",x)
