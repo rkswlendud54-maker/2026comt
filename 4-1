@@ -76,6 +76,15 @@ move(-50, -158)
 circle(12, "black")
 move(20, -158)
 circle(12, "black")
+
+move(70, -145)
+rectangle(110, 25, "orange")
+move(95, -120)
+rectangle(60, 25, "orange")
+move(90, -158)
+circle(12, "purple")
+move(160, -158)
+circle(12, "purple")
     
 
 
