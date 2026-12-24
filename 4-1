@@ -1,32 +1,81 @@
 import turtle
 t = turtle.Turtle()
 t.shape("turtle")
+t.speed(10)
 
-def square():
-    t.forward(100)
-    t.left(90)
-    t.forward(100)
-    t.left(90)
-    t.forward(100)
-    t.left(90)
-    t.forward(100)
+def move(x,y):
+    t.penup()
+    t.goto(x,y)
+    t.pendown()
+
+def rectangle(w, h, c):
+    t.fillcolor(c)
+    t.begin_fill()
     
-def drawcircle():
-    t.circle(100)
+    t.forward(w)
+    t.left(90)
+    t.forward(h)
+    t.left(90)
+    t.forward(w)
+    t.left(90)
+    t.forward(h)
+    t.left(90)
+    
+    t.end_fill()
+    
+def triangle(s, c):
+    t.fillcolor(c)
+    t.begin_fill()
+    
+    t.forward(s)
+    t.left(120)
+    t.forward(s)
+    t.left(120)
+    t.forward(s)
+    t.left(120)
+    
+    t.end_fill()
+    
+def circle(r, c):
+    t.fillcolor(c)
+    t.begin_fill()
+    t.circle(r)
+    t.end_fill()
+    
+move(-320, -175)
+rectangle(640, 75, "gray")
+
+move(-290, -100)
+rectangle(110, 90, "pink")
+move(-290, -10)
+triangle(110, "brown")
+move(-270, -70)
+rectangle(68, 45, "yellow")
+
+move(-150, -100)
+rectangle(100, 110, "beige")
+move(-150, 10)
+triangle(100, "black")
+move(-115, -100)
+rectangle(30, 45, "brown")
+move(-115, -25)
+rectangle(30, 30, "blue")
+
+move(260, -100)
+rectangle(20, 65, "brown")
+move(220, -35)
+triangle(100, "green")
+move(225, 5)
+triangle(90, "green")
+
+move(-70, -145)
+rectangle(110, 25, "red")
+move(-45, -120)
+rectangle(60, 25, "red")
+move(-50, -158)
+circle(12, "black")
+move(20, -158)
+circle(12, "black")
     
 
-square()
-drawcircle()
-t.left(180)
 
-square()
-drawcircle()
-t.left(180)
-
-square()
-drawcircle()
-t.left(180)
-
-square()
-drawcircle()
-t.left(180)
