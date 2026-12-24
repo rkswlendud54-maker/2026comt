@@ -1,0 +1,32 @@
+import turtle
+t = turtle.Turtle()
+t.shape("turtle")
+
+def square():
+    t.forward(100)
+    t.left(90)
+    t.forward(100)
+    t.left(90)
+    t.forward(100)
+    t.left(90)
+    t.forward(100)
+    
+def drawcircle():
+    t.circle(100)
+    
+
+square()
+drawcircle()
+t.left(180)
+
+square()
+drawcircle()
+t.left(180)
+
+square()
+drawcircle()
+t.left(180)
+
+square()
+drawcircle()
+t.left(180)
