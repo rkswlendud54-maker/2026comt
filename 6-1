@@ -1,0 +1,19 @@
+import random
+
+age = int(input("나이를 입력하세요:"))
+parent = input("보호자 동반 여부(o/x):")
+if age >= 16:
+    print("야간 자전거 대여 가능")
+    
+    coin = random.choice(["앞","뒤"])
+    
+    if coin == "앞":
+        print("당첨.")
+        print("대여료 무료")
+    else:
+        print("꽝")
+        print("1000원")
+elif age >= 10 and parent == "o":
+    print("야간 자전거 대여 가능")
+else:
+    print("야간 자전거 대여 불가")
