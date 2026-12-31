@@ -1,0 +1,29 @@
+def sumbit_assignment(on_time,late_min,has_comment,penalty):
+    score = 100
+    
+    if on_time == False:
+        score = score - late_min
+        
+    if has_comment == False:
+        score = score - 10
+    
+    if penalty > 10:
+        penalty = 10
+    score = score - penalty
+    
+    if score >= 90:
+        return "A"
+    
+    elif score >= 80:
+        return "B"
+    
+    elif score >= 70:
+        return "C"
+    
+    elif score >= 60:
+        return "D"
+    
+    else:
+        return "F"
+
+print(sumbit_assignment(True,0,True,8))
